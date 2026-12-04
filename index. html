@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yadesa Gobena - My First Website</title>
+</head>
+
+<body>
+
+    <h1>Welcome to My Website</h1>
+
+    <h2>About Me</h2>
+
+    <p>
+        My name is Yadesa Gobena.
+        I am a Grade 10 student.
+        I am a beginner in web development.
+    </p>
+
+    <h2>My Goals</h2>
+
+    <p>
+        My main goal is to understand the problems
+        in my community and find solutions.
+        I also want to help young people develop
+        their knowledge and skills through technology.
+    </p>
+
+    <h2>My Skills</h2>
+
+    <ul>
+        <li>Learning HTML</li>
+        <li>Learning Web Development</li>
+        <li>Problem Solving</li>
+        <li>Technology</li>
+    </ul>
+
+    <h2>My Dreams</h2>
+
+    <p>
+        I want to become a professional full-stack developer.
+        I want to create useful websites and applications.
+        I believe technology can help solve community problems.
+    </p>
+
+    <h2>My Message</h2>
+
+    <p>
+        I am a beginner today, but I believe
+        I can become a professional developer tomorrow.
+        Learning every day is the key to success.
+    </p>
+
+    <h2>Contact Me</h2>
+
+    <p>Email: yadesa@example.com</p>
+
+    <footer>
+        <p>Copyright 2026 - Yadesa Gobena</p>
+    </footer>
+
+</body>
+
+</html>
